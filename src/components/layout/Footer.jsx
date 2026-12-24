@@ -3,6 +3,7 @@ import { contact } from '../../data/contact.js';
 import { orSoon } from '../../utils/helpers.js';
 import Logo from '../common/Logo.jsx';
 import Reveal from '../common/Reveal.jsx';
+import { STUDIO_URL } from '../../data/sanity.js';
 
 export default function Footer() {
   return (
@@ -36,6 +37,8 @@ export default function Footer() {
       </div>
       <div className="foot-base">
         <span>© 2026 Cafe Lunelle. All rights reserved.</span>
+        {/* opens the café's Sanity Studio, where staff manage events */}
+        <a className="foot-staff" href={STUDIO_URL} target="_blank" rel="noreferrer">Staff login</a>
         <a href="#top" onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }}>Back to top ↑</a>
       </div>
     </footer>
