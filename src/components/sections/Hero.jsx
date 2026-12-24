@@ -58,7 +58,7 @@ export default function Hero() {
         <p className="hero-sub">Discover a place where beautiful flavours, warm moments, and unforgettable experiences come together.</p>
         <div className="hero-actions">
           <Button href="#menu">Explore our menu</Button>
-          <Button href="#about" variant="ghost">Discover our story</Button>
+          <Button href="#events" variant="ghost">View our upcoming events</Button>
         </div>
       </div>
 
