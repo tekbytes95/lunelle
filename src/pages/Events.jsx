@@ -29,7 +29,7 @@ function EventCard({ event, past, delay }) {
         </span>
       </div>
       <div className="ev-body">
-        {past && <span className="ev-tag">Happened{photos.length > 1 ? ` · ${photos.length} photos` : ''}</span>}
+        {past && <span className="ev-tag">Concluded{photos.length > 1 ? ` · ${photos.length} photos` : ''}</span>}
         <h3>{event.title}</h3>
         <p className="ev-meta">
           {p.full}
@@ -58,7 +58,7 @@ export default function Events() {
             Upcoming <span>{upcoming.length}</span>
           </button>
           <button type="button" role="tab" aria-selected={tab === 'past'} className={cx(tab === 'past' && 'is-on')} onClick={() => setTab('past')}>
-            Already happened <span>{past.length}</span>
+            Concluded <span>{past.length}</span>
           </button>
         </Reveal>
       </section>
@@ -79,8 +79,8 @@ export default function Events() {
           </div>
         ) : (
           <div className="ev-empty">
-            <h2>{tab === 'past' ? 'No past events yet' : 'No upcoming events right now'}</h2>
-            <p>{tab === 'past' ? 'Events will appear here once they have happened.' : 'Check back soon — new events are added here first.'}</p>
+            <h2>{tab === 'past' ? 'No concluded events yet' : 'No upcoming events right now'}</h2>
+            <p>{tab === 'past' ? 'Events move here once they have concluded.' : 'Check back soon — new events are added here first.'}</p>
           </div>
         )}
         {!live && (

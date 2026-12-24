@@ -133,7 +133,7 @@ function EventsAdminDemo() {
           <header className="adm-head">
             <div>
               <h1>Events</h1>
-              <p>{events.length} events · upcoming ones move to “Already happened” on their own after the date.</p>
+              <p>{events.length} events · upcoming ones move to “Concluded” on their own after the date.</p>
             </div>
             <button type="button" className="adm-btn adm-primary" onClick={() => { setDraft(blank()); setErrors({}); }}>
               + New event
@@ -240,7 +240,7 @@ function EventsAdminDemo() {
                     <b>{e.title}</b>
                     <span>{formatDate(e.date)}{e.time && ` · ${e.time}`} · {e.venue}{ph.length > 1 && ` · ${ph.length} photos`}</span>
                   </div>
-                  <span className={cx('adm-status', e.date < today && 'is-past')}>{e.date < today ? 'Already happened' : 'Upcoming'}</span>
+                  <span className={cx('adm-status', e.date < today && 'is-past')}>{e.date < today ? 'Concluded' : 'Upcoming'}</span>
                   {confirmId === e.id ? (
                     <span className="adm-confirm">
                       Delete “{e.title}”?

@@ -23,7 +23,7 @@ export default defineType({
       name: 'date',
       title: 'Date',
       type: 'date',
-      description: 'After this date the event moves to “Already happened” on the website by itself.',
+      description: 'After this date the event moves to “Concluded” on the website by itself.',
       options: { dateFormat: 'D MMMM YYYY' },
       validation: (r) => r.required().error('Pick the event date.'),
     }),

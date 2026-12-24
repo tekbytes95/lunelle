@@ -25,10 +25,10 @@ export default defineConfig({
                   .defaultOrdering([{ field: 'date', direction: 'asc' }])
               ),
             S.listItem()
-              .title('Already happened')
+              .title('Concluded')
               .child(
                 S.documentList()
-                  .title('Already happened')
+                  .title('Concluded')
                   .schemaType('event')
                   .filter('_type == "event" && date < $today')
                   .params({ today: localToday() })
