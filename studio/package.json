@@ -13,6 +13,6 @@
     "react": "^19.2.2",
     "react-dom": "^19.2.2",
     "sanity": "^6",
-    "styled-components": "^6.1"
+    "styled-components": "^6.1.15"
   }
 }
